@@ -95,6 +95,6 @@ This demonstrates the tradeoff between minimizing potential credit losses and in
 
 ## Data Source
 
-LendingClub historical loan dataset (2007–2018).
+LendingClub historical loan dataset (2007-2018).
 
 The dataset is not included in this repository due to its size. To reproduce the analysis, update the dataset path in the notebook and run the cells in order.
